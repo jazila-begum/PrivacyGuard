@@ -1,0 +1,11 @@
+personal/
+dataset/
+YOLO/yolov5/guard_yolov5/
+YOLO/yolov5/Aadhar-card-entity-detection-1/
+YOLO/yolov11/guard_yolov11/
+YOLO/yolov11/Aadhar-card-entity-detection-1/
+YOLO/yolov8/guard_yolov8
+YOLO/yolov8/Aadhar-card-entity-detection-1/
+.vscode
+__pycache__
+
